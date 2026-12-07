@@ -1,5 +1,6 @@
 # Ex5-Animator-Movement
-
+# Name : ABHINAV GURU R
+# Register Number : 212225040009
 ## Aim:
 To develop a animator movement for a player using unity.
 
@@ -29,9 +30,6 @@ Drag Animator Controller to the GameObject in the Inspector.
 
 ## Program:
 
-Name: ABHINAV GURU R
-
-Register Number: 212225040009
 
 ```
 using UnityEngine;
